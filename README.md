@@ -14,7 +14,7 @@ No build system, no framework, no JavaScript — just plain HTML and CSS.
 
 ## Before publishing
 
-- Support email is currently set to `anton-i-bor@hotmail.com` in
+- Support email is currently set to `anton@bor.se` in
   `index.html` and `privacy.html`. Update if this changes.
 - Replace the `[REPLACE THIS]` sections in `privacy.html` with information
   that accurately describes the app's actual data practices.
