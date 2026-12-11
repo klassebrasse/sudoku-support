@@ -22,10 +22,10 @@ No build system, no framework, no JavaScript — just plain HTML and CSS.
 
 ## Enabling GitHub Pages
 
-1. Push this repository to GitHub (branch: `main`).
+1. Push this repository to GitHub (branch: `master`).
 2. In the repository, go to **Settings → Pages**.
 3. Under **Build and deployment**, set **Source** to **Deploy from a branch**.
-4. Select branch `main` and folder `/ (root)`, then save.
+4. Select branch `master` and folder `/ (root)`, then save.
 5. GitHub will publish the site at:
 
    ```
