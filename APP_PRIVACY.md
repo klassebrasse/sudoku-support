@@ -1,6 +1,6 @@
-# App Store Connect — App Privacy answers (DRAFT)
+# App Store Connect — App Privacy answers
 
-> Draft, not legal advice. Matches `PRIVACY.draft.md`.
+> Not legal advice. Matches `privacy.html`; update both together.
 
 **Do you or your third-party partners collect data from this app?** Yes.
 
