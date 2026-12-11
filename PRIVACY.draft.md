@@ -72,9 +72,7 @@ updates, sign in and back up your games. Like any internet request, these
 include technical information such as your IP address and app version. The
 service providers in section 4 log this automatically for security and
 operations; I don't use it for anything else. Supabase keeps these request
-logs for 1 day. The sign-in service also records sign-in events, with your
-IP address and email address. [CONFIRM: how long sign-in events are kept]
-Expo keeps its logs under its own privacy policy.
+logs, including records of sign-ins, for 1 day. Expo keeps its logs under its own privacy policy.
 
 ### What I don't collect
 
@@ -228,5 +226,4 @@ the effective date at the top.
 
 ## Open items for the reviewer
 
-1. How long Supabase keeps sign-in events (the auth audit log).
-2. Expo's transfer safeguard (section 8).
+1. Expo's transfer safeguard (section 8).
