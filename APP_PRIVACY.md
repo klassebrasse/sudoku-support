@@ -31,9 +31,9 @@ Pricing and Availability → App Availability.
 
 **Other App Store Connect fields**
 
-- Privacy Policy URL: `https://KlasseBrasse.github.io/sudoku-support/privacy.html`
+- Privacy Policy URL: `https://klassebrasse.github.io/sudoku-support/privacy.html`
 - User Privacy Choices URL (optional):
-  `https://KlasseBrasse.github.io/sudoku-support/privacy.html#your-rights`
+  `https://klassebrasse.github.io/sudoku-support/privacy.html#your-rights`
 - Account deletion (Guideline 5.1.1(v)): in the app, under Settings → Account.
 
 **Privacy manifest:** the app repo doesn't define `ios.privacyManifests` in

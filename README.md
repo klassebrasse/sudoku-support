@@ -18,7 +18,7 @@ No build system, no framework, no JavaScript — just plain HTML and CSS.
 - Support email is currently set to `anton@bor.se` in
   `index.html` and `privacy.html`. Update if this changes.
 - Canonical URLs in `index.html` and `privacy.html` are set to
-  `https://KlasseBrasse.github.io/sudoku-support/`.
+  `https://klassebrasse.github.io/sudoku-support/`.
 
 ## Enabling GitHub Pages
 
@@ -29,10 +29,10 @@ No build system, no framework, no JavaScript — just plain HTML and CSS.
 5. GitHub will publish the site at:
 
    ```
-   https://KlasseBrasse.github.io/sudoku-support/
+   https://klassebrasse.github.io/sudoku-support/
    ```
 
 ## URLs for App Store Connect
 
-- **Support URL:** `https://KlasseBrasse.github.io/sudoku-support/`
-- **Privacy Policy URL:** `https://KlasseBrasse.github.io/sudoku-support/privacy.html`
+- **Support URL:** `https://klassebrasse.github.io/sudoku-support/`
+- **Privacy Policy URL:** `https://klassebrasse.github.io/sudoku-support/privacy.html`
