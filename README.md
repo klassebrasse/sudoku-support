@@ -9,15 +9,14 @@ No build system, no framework, no JavaScript — just plain HTML and CSS.
 
 - `index.html` — support homepage
 - `privacy.html` — privacy policy
+- `APP_PRIVACY.md` — App Store Connect App Privacy answers (keep in sync with `privacy.html`)
 - `404.html` — not found page
 - `style.css` — shared styles (light/dark mode via `prefers-color-scheme`)
 
 ## Before publishing
 
-- Support email is currently set to `anton-i-bor@hotmail.com` in
+- Support email is currently set to `anton@bor.se` in
   `index.html` and `privacy.html`. Update if this changes.
-- Replace the `[REPLACE THIS]` sections in `privacy.html` with information
-  that accurately describes the app's actual data practices.
 - Canonical URLs in `index.html` and `privacy.html` are set to
   `https://KlasseBrasse.github.io/sudoku-support/`.
 
