@@ -5,7 +5,7 @@
 > publishing and resolve every `[CONFIRM: …]` marker. The HTML version is
 > `privacy.draft.html`; once reviewed it replaces `privacy.html`.
 
-**Effective date:** [CONFIRM: the date you publish, e.g. 11 December 2026]
+**Effective date:** 11 December 2026
 
 Daily Nine is a Sudoku app for iPhone and iPad. It works offline, and an
 account is optional. If you don't sign in, your games and settings stay on
@@ -62,18 +62,19 @@ backed up, as described below.
 - **Apple or Google**, when you sign in, send a sign-in token with your
   account identifier at that provider and your email address. **Google also
   includes your name and profile picture link.** The app doesn't use or show
-  them, but they are stored with your account by the sign-in service
-  (Supabase).
+  them today; they are kept with your account by the sign-in service
+  (Supabase) so they can be shown on your profile in a future version.
 
 ### Technical information from internet requests
 
 The app connects to the internet to download daily puzzles, check for app
 updates, sign in and back up your games. Like any internet request, these
 include technical information such as your IP address and app version. The
-service providers in section 4 log this for security and operations. The
-sign-in service also records sign-in events, including the IP address.
-[CONFIRM: how long Supabase keeps request logs on your plan (Free plan: 1
-day), how long it keeps the auth audit log, and Expo's log retention]
+service providers in section 4 log this automatically for security and
+operations; I don't use it for anything else. Supabase keeps these request
+logs for 1 day. The sign-in service also records sign-in events, with your
+IP address and email address. [CONFIRM: how long sign-in events are kept]
+Expo keeps its logs under its own privacy policy.
 
 ### What I don't collect
 
@@ -85,12 +86,12 @@ use advertising identifiers or track you across other apps and websites.
 
 | Purpose | Data | Legal basis under GDPR |
 |---|---|---|
-| Your account, backup, and restoring your games on another device | Email, account identifier, username, game results | Performing our agreement with you (Art. 6(1)(b)) [CONFIRM] |
-| The daily leaderboard | Username, your daily puzzle results | Performing our agreement with you (Art. 6(1)(b)) [CONFIRM: or consent, Art. 6(1)(a)] |
-| The daily reminder and announcements, at a sensible local time, in your language, with your current streak | Push token, platform, time zone, language, notification choices, game results | Your consent, which you give by turning notifications on (Art. 6(1)(a)) [CONFIRM] |
-| Making sure no notification is sent twice, and removing tokens for devices that no longer accept notifications | Notification log | Legitimate interests: running the service reliably (Art. 6(1)(f)) [CONFIRM] |
-| Security and operating the service | IP address and other technical log data | Legitimate interests: keeping the service secure (Art. 6(1)(f)) [CONFIRM] |
-| Name and profile picture link from Google | Kept as received from Google at sign-in; not used | [CONFIRM: legal basis for keeping data the app doesn't use — a reviewer may advise not storing it (data minimisation)] |
+| Your account, backup, and restoring your games on another device | Email, account identifier, username, game results | Performing our agreement with you (Art. 6(1)(b)) |
+| The daily leaderboard | Username, your daily puzzle results | Performing our agreement with you (Art. 6(1)(b)) |
+| The daily reminder and announcements, at a sensible local time, in your language, with your current streak | Push token, platform, time zone, language, notification choices, game results | Your consent, which you give by turning notifications on (Art. 6(1)(a)) |
+| Making sure no notification is sent twice, and removing tokens for devices that no longer accept notifications | Notification log | Legitimate interests: running the service reliably (Art. 6(1)(f)) |
+| Security and operating the service | IP address and other technical log data | Legitimate interests: keeping the service secure (Art. 6(1)(f)) |
+| Showing your name and picture on your profile in a future version | Name and profile picture link from Google | Legitimate interests: having them ready for your profile (Art. 6(1)(f)) |
 
 I don't sell your information, use it for advertising, or make automated
 decisions about you that have legal or similarly significant effects.
@@ -138,9 +139,9 @@ features you use:
 | `sudoku-daily-progress`, `sudoku-migrations` | Internal: upgrading data from older app versions |
 | Keychain | Your sign-in session |
 
-This website uses no cookies or scripts. It is hosted on GitHub Pages, which
-logs visitors' IP addresses for security. [CONFIRM: keep or remove this
-sentence]
+This website uses no cookies or scripts. GitHub, which hosts it, may log
+visitors' IP addresses for security under its own privacy policy. I don't
+have access to those logs.
 
 ## 6. How long I keep it
 
@@ -150,14 +151,12 @@ sentence]
   account, your account, username, game results, push tokens, notification
   choices and notification log are deleted from the database straight away.
   The backend has no automatic backups, so no backup copy remains.
-  [CONFIRM: re-check this if you move to a paid Supabase plan, which keeps
-  daily backups]
 - **Push token:** removed when you sign out, or when Apple reports that your
   device no longer accepts notifications from the app.
-- **Notification log:** for as long as your account exists. [CONFIRM: or set
-  a fixed period, e.g. 90 days — there is no automatic cleanup today]
-- **Technical logs:** [CONFIRM: retention periods, see section 2]
-- **Emails you send me:** [CONFIRM: how long you keep support emails]
+- **Notification log:** for as long as your account exists.
+- **Technical logs:** see section 2.
+- **Emails you send me:** until you ask me to delete them, or until I no
+  longer need them to help you.
 
 ## 7. Your rights
 
@@ -192,15 +191,14 @@ You can also complain to a data protection authority. In Sweden that is
 Integritetsskyddsmyndigheten (IMY, [imy.se](https://www.imy.se)); you can
 also contact the authority where you live or work.
 
-I offer these rights to every user, wherever you live. [CONFIRM]
-
 ## 8. International transfers
 
 The database is in the EU (Frankfurt, Germany). Expo, Apple and Google are
 based in the United States, so data they handle (section 4) may be
-transferred there. [CONFIRM: the safeguard for each transfer, for example
-the provider's certification under the EU–US Data Privacy Framework, or
-Standard Contractual Clauses in its data processing agreement]
+transferred there. Apple and Google are certified under the EU–US Data
+Privacy Framework. [CONFIRM: Expo's safeguard — Data Privacy Framework
+certification or Standard Contractual Clauses in its data processing
+agreement]
 
 ## 9. Security
 
@@ -230,17 +228,5 @@ the effective date at the top.
 
 ## Open items for the reviewer
 
-1. Effective date.
-2. Supabase request-log and auth-audit-log retention; Expo log retention.
-3. Legal basis for each purpose in section 3 (all are suggestions).
-4. Legal basis for keeping Google's name and profile picture link, or
-   whether to stop storing them.
-5. Whether to keep the GitHub Pages sentence.
-6. Backups: re-check if the Supabase plan changes.
-7. Retention period for the notification log.
-8. Retention of support emails.
-9. Offering GDPR rights to all users worldwide.
-10. Transfer safeguards for Expo, Apple and Google (US).
-11. Which other laws apply for a worldwide release (for example California's
-    CCPA/CPRA, which applies only to businesses above its thresholds) — not
-    drafted here.
+1. How long Supabase keeps sign-in events (the auth audit log).
+2. Expo's transfer safeguard (section 8).

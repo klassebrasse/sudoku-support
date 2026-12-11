@@ -1,7 +1,6 @@
 # App Store Connect — App Privacy answers (DRAFT)
 
-> Draft, not legal advice. Matches `PRIVACY.draft.md`. Resolve the
-> `[CONFIRM]` rows before submitting.
+> Draft, not legal advice. Matches `PRIVACY.draft.md`.
 
 **Do you or your third-party partners collect data from this app?** Yes.
 
@@ -11,23 +10,24 @@ App Tracking Transparency prompt.
 | Data type (Apple's category) | Collected | Linked to the user | Used for tracking | Purposes | Source in code |
 |---|---|---|---|---|---|
 | Contact Info — Email Address | Yes | Yes | No | App Functionality | `auth.users.email` via Apple/Google sign-in (`src/services/auth.ts:290`) |
-| Contact Info — Name | Yes | Yes | No | App Functionality | Google sign-in only; Supabase stores it in `auth.users` metadata. Not used by the app |
+| Contact Info — Name | Yes | Yes | No | App Functionality | Google sign-in only; Supabase stores it in `auth.users` metadata, kept for a future profile feature |
 | Identifiers — User ID | Yes | Yes | No | App Functionality | Account ID and username (`profiles`) |
-| User Content — Gameplay Content [CONFIRM: or Usage Data — Product Interaction] | Yes | Yes | No | App Functionality | `game_results` backup and leaderboard (`src/services/sync.ts:232`) |
-| Identifiers — Device ID [CONFIRM: Apple doesn't say whether a push token counts; declaring it is the cautious choice] | Yes | Yes | No | App Functionality | Expo push token (`push_tokens`) |
-| Other Data — Other Data Types [CONFIRM: time zone and app language, used to time and localise notifications] | Yes | Yes | No | App Functionality | `push_tokens.timezone`, `push_tokens.locale` |
+| User Content — Gameplay Content | Yes | Yes | No | App Functionality | `game_results` backup and leaderboard (`src/services/sync.ts:232`) |
+| Identifiers — Device ID (push token; declared to be safe) | Yes | Yes | No | App Functionality | Expo push token (`push_tokens`) |
+| Other Data — Other Data Types (time zone, app language) | Yes | Yes | No | App Functionality | `push_tokens.timezone`, `push_tokens.locale` |
 
 **Don't declare:**
 
 - Device-only data (settings, puzzles, local history): it never leaves the
   device unless the user signs in, and then it's covered by Gameplay Content.
 - Diagnostics: no crash or performance reporting. The app version and
-  platform on each game result belong to the gameplay row. [CONFIRM: or
-  add Diagnostics — Other Diagnostic Data]
+  platform on each game result belong to the gameplay row.
 - IP addresses in Supabase/Expo request logs: used only to serve the request
-  and kept briefly (Supabase Free plan: 1 day). [CONFIRM: retention]
+  and kept briefly (Supabase: 1 day).
 - Google's profile picture link: it's a URL, not a photo the user uploads.
-  [CONFIRM]
+
+**Availability:** to release in the EU only, choose those countries under
+Pricing and Availability → App Availability.
 
 **Other App Store Connect fields**
 

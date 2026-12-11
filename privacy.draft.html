@@ -22,7 +22,7 @@
 <main>
   <div class="wrap">
     <h1>Privacy Policy</h1>
-    <p class="lead">Effective date: [CONFIRM: the date you publish, e.g. 11 December 2026]</p>
+    <p class="lead">Effective date: 11 December 2026</p>
 
     <p>
       Daily Nine is a Sudoku app for iPhone and iPad. It works offline, and
@@ -104,19 +104,21 @@
       When you sign in, Apple or Google send a sign-in token with your
       account identifier at that provider and your email address. Google
       also includes your name and profile picture link. The app doesn't use
-      or show them, but they are stored with your account by the sign-in
-      service (Supabase).
+      or show them today; they are kept with your account by the sign-in
+      service (Supabase) so they can be shown on your profile in a future
+      version.
     </p>
 
     <p><strong>Technical information from internet requests.</strong>
       The app connects to the internet to download daily puzzles, check for
       app updates, sign in and back up your games. Like any internet
       request, these include technical information such as your IP address
-      and app version. The service providers in section 4 log this for
-      security and operations. The sign-in service also records sign-in
-      events, including the IP address. [CONFIRM: how long Supabase keeps
-      request logs on your plan (Free plan: 1 day), how long it keeps the
-      auth audit log, and Expo's log retention]
+      and app version. The service providers in section 4 log this
+      automatically for security and operations; I don't use it for
+      anything else. Supabase keeps these request logs for 1 day. The
+      sign-in service also records sign-in events, with your IP address and
+      email address. [CONFIRM: how long sign-in events are kept] Expo keeps
+      its logs under its own privacy policy.
     </p>
 
     <p><strong>What I don't collect.</strong>
@@ -132,35 +134,35 @@
         <strong>Your account, backup, and restoring your games on another
         device</strong> (email, account identifier, username, game results).
         Legal basis: performing our agreement with you (GDPR Art. 6(1)(b)).
-        [CONFIRM]
       </li>
       <li>
         <strong>The daily leaderboard</strong> (username, your daily puzzle
         results). Legal basis: performing our agreement with you (Art.
-        6(1)(b)). [CONFIRM: or consent, Art. 6(1)(a)]
+        6(1)(b)).
       </li>
       <li>
         <strong>The daily reminder and announcements</strong>, at a sensible
         local time, in your language, with your current streak (push token,
         platform, time zone, language, notification choices, game results).
         Legal basis: your consent, which you give by turning notifications
-        on (Art. 6(1)(a)). [CONFIRM]
+        on (Art. 6(1)(a)).
       </li>
       <li>
         <strong>Making sure no notification is sent twice</strong>, and
         removing tokens for devices that no longer accept notifications
         (notification log). Legal basis: legitimate interests in running the
-        service reliably (Art. 6(1)(f)). [CONFIRM]
+        service reliably (Art. 6(1)(f)).
       </li>
       <li>
         <strong>Security and operating the service</strong> (IP address and
         other technical log data). Legal basis: legitimate interests in
-        keeping the service secure (Art. 6(1)(f)). [CONFIRM]
+        keeping the service secure (Art. 6(1)(f)).
       </li>
       <li>
-        <strong>Name and profile picture link from Google</strong>, kept as
-        received at sign-in and not used. [CONFIRM: legal basis for keeping
-        data the app doesn't use, or stop storing it]
+        <strong>Showing your name and picture on your profile in a future
+        version</strong> (name and profile picture link from Google). Legal
+        basis: legitimate interests in having them ready for your profile
+        (Art. 6(1)(f)).
       </li>
     </ul>
     <p>
@@ -219,9 +221,9 @@
       <li>Your sign-in session (in the Keychain).</li>
     </ul>
     <p>
-      This website uses no cookies or scripts. It is hosted on GitHub Pages,
-      which logs visitors' IP addresses for security. [CONFIRM: keep or
-      remove this sentence]
+      This website uses no cookies or scripts. GitHub, which hosts it, may
+      log visitors' IP addresses for security under its own privacy policy.
+      I don't have access to those logs.
     </p>
 
     <h2>6. How long I keep it</h2>
@@ -235,8 +237,7 @@
         When you delete your account, your account, username, game results,
         push tokens, notification choices and notification log are deleted
         from the database straight away. The backend has no automatic
-        backups, so no backup copy remains. [CONFIRM: re-check this if you
-        move to a paid Supabase plan, which keeps daily backups]
+        backups, so no backup copy remains.
       </li>
       <li>
         <strong>Push token:</strong> removed when you sign out, or when Apple
@@ -245,10 +246,13 @@
       </li>
       <li>
         <strong>Notification log:</strong> for as long as your account
-        exists. [CONFIRM: or set a fixed period, e.g. 90 days]
+        exists.
       </li>
-      <li><strong>Technical logs:</strong> [CONFIRM: retention periods, see section 2]</li>
-      <li><strong>Emails you send me:</strong> [CONFIRM: how long you keep support emails]</li>
+      <li><strong>Technical logs:</strong> see section 2.</li>
+      <li>
+        <strong>Emails you send me:</strong> until you ask me to delete them,
+        or until I no longer need them to help you.
+      </li>
     </ul>
 
     <h2 id="your-rights">7. Your rights</h2>
@@ -300,16 +304,13 @@
       <a href="https://www.imy.se">imy.se</a>); you can also contact the
       authority where you live or work.
     </p>
-    <p>I offer these rights to every user, wherever you live. [CONFIRM]</p>
 
     <h2>8. International transfers</h2>
     <p>
       The database is in the EU (Frankfurt, Germany). Expo, Apple and Google
       are based in the United States, so data they handle (section 4) may be
-      transferred there. [CONFIRM: the safeguard for each transfer, for
-      example the provider's certification under the EU–US Data Privacy
-      Framework, or Standard Contractual Clauses in its data processing
-      agreement]
+      transferred there. Apple and Google are certified under the EU–US Data
+      Privacy Framework. [CONFIRM: Expo's safeguard]
     </p>
 
     <h2>9. Security</h2>
