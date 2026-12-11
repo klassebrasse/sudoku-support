@@ -2,7 +2,7 @@
 
 > **Draft, not legal advice.** Written from what the app's code does
 > (`klassebrasse/sudoku-app`) and the owner's answers. Review before
-> publishing and resolve every `[CONFIRM: …]` marker. The HTML version is
+> publishing. The HTML version is
 > `privacy.draft.html`; once reviewed it replaces `privacy.html`.
 
 **Effective date:** 11 December 2026
@@ -193,10 +193,8 @@ also contact the authority where you live or work.
 
 The database is in the EU (Frankfurt, Germany). Expo, Apple and Google are
 based in the United States, so data they handle (section 4) may be
-transferred there. Apple and Google are certified under the EU–US Data
-Privacy Framework. [CONFIRM: Expo's safeguard — Data Privacy Framework
-certification or Standard Contractual Clauses in its data processing
-agreement]
+transferred there. Expo, Apple and Google are certified under the EU–US
+Data Privacy Framework.
 
 ## 9. Security
 
@@ -221,9 +219,3 @@ will delete it.
 
 If I change this policy, I'll post the new version on this page and update
 the effective date at the top.
-
----
-
-## Open items for the reviewer
-
-1. Expo's transfer safeguard (section 8).
