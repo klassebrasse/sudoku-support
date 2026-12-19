@@ -16,7 +16,7 @@ No build system, no framework, no JavaScript — just plain HTML and CSS.
 
 ## Before publishing
 
-- Support email is currently set to `anton@bor.se` in
+- Support email is currently set to `antonklasson97@gmail.com` in
   `index.html`, `privacy.html` and `terms.html`. Update if this changes.
 - Canonical URLs in `index.html` and `privacy.html` are set to
   `https://klassebrasse.github.io/sudoku-support/`.
